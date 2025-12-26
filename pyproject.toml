@@ -1,0 +1,16 @@
+[project]
+name = "product-chat-assistant"
+version = "0.1.0"
+description = "Doc-grounded product sales & support chat assistant (Gradio UI) with docs-gap alerts and lead capture."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "gradio>=5.22.0",
+  "openai>=1.40.0",
+  "python-dotenv>=1.0.1",
+  "pypdf>=4.2.0",
+  "requests>=2.32.0",
+]
+
+[project.scripts]
+product-chat = "product_chat_assistant:main"

@@ -1,0 +1,10 @@
+SignalWeave Analytics Fabric is an analytics platform for real-time event ingestion, governed metrics, and data activation.
+It supports SDK/API ingestion with schema enforcement, streaming routing to warehouses/lakes, and a versioned semantic metrics layer
+to prevent metric drift across teams.
+
+Governance features include RBAC, SSO (SAML/OIDC), audit logs, and PII handling (redaction, tokenization, and optional vaulted encryption).
+Identity Graph supports anonymous-to-known linking and consent flags, enabling privacy-aware segmentation and activation.
+
+Common demo topics: end-to-end pipeline from SDK event to warehouse to BI dashboard, schema change workflows, PII tokenization,
+identity resolution rules, and sizing for MTE, peak ingest rate, and retention. Pricing is typically based on monthly tracked events and connectors,
+with enterprise options for custom retention, residency, and 24x7 support.
